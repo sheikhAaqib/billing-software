@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Arrham Trader’s – Medical Billing Software</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ================= TOP SECTION ================= -->
+<div class="top-section">
+    <div class="top-left">
+        <div class="company-name">Arrham Trader’s</div>
+        <div class="company-tagline">Medical Billing Software</div>
+    </div>
+
+    <div class="top-right">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg"
+             alt="WhatsApp"
+             class="whatsapp-icon">
+        <span class="contact-number">+92 300 4479 117</span>
+    </div>
+</div>
+
+
+<!-- ================= MIDDLE SECTION ================= -->
+<div class="middle-section">
+
+    <!-- Invoice Info -->
+    <div class="invoice-info">
+        <input type="text" id="customerName" placeholder="Customer Name">
+        <input type="text" id="invoiceNo" readonly>
+        <input type="date" id="invoiceDate">
+    </div>
+
+    <button onclick="printBill()">Print Invoice</button>
+
+    <!-- Billing Box -->
+    <div class="billing-box">
+        <input type="text" id="productName" placeholder="Product Name">
+        <input type="number" id="price" placeholder="Price">
+        <input type="number" id="quantity" placeholder="Quantity">
+
+        <input type="number" id="itemDiscount" placeholder="Item Discount %">
+
+        <input type="number" id="billDiscount" placeholder="Bill Discount %">
+        <button onclick="applyBillDiscount()">Apply Bill Discount</button>
+
+        <label>
+            <input type="checkbox" id="gstAllowed"> Apply GST
+        </label>
+
+        <input type="number" id="gstRate" placeholder="GST %" value="5">
+
+        <button onclick="addItem()">Add / Update Item</button>
+    </div>
+
+    <!-- Bill Table -->
+    <table>
+        <thead>
+            <tr>
+                <th>Product</th>
+                <th>Price</th>
+                <th>Qty</th>
+                <th>Discount</th>
+                <th>Total</th>
+                <th>GST</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+        <tbody id="billItems"></tbody>
+    </table>
+
+    <!-- Totals -->
+    <h3>Sub Total: <span id="total">0</span></h3>
+    <h3>GST: <span id="gst">0</span></h3>
+    <h3>Bill Discount: <span id="billDiscountAmount">0</span></h3>
+    <h2>Grand Total: <span id="grandTotal">0</span></h2>
+
+</div>
+
+<!-- ================= BOTTOM SECTION ================= -->
+<div class="bottom-section">
+    Powered by <strong>Arrham Trader’s</strong>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

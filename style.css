@@ -1,0 +1,183 @@
+/* ========== GLOBAL ========== */
+body {
+    margin: 0;
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: #f0f6ff;
+    color: #1f2937;
+}
+
+/* ========== TOP SECTION ========== */
+.top-section {
+    background: #2563eb;
+    color: #ffffff;
+    text-align: center;
+    padding: 18px 10px;
+}
+
+.company-name {
+    font-size: 26px;
+    font-weight: 700;
+    letter-spacing: 1px;
+}
+
+.company-tagline {
+    font-size: 14px;
+    opacity: 0.9;
+}
+
+/* ========== MIDDLE SECTION ========== */
+.middle-section {
+    background: #ffffff;
+    min-height: calc(100vh - 140px);
+    padding: 20px 0;
+    text-align: center;
+}
+
+/* invoice info */
+.invoice-info input {
+    padding: 8px;
+    margin: 5px;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+/* billing box */
+.billing-box {
+    background: #ffffff;
+    width: 340px;
+    margin: 20px auto;
+    padding: 18px;
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.billing-box input {
+    width: 95%;
+    padding: 9px;
+    margin: 7px 0;
+    border-radius: 6px;
+    border: 1px solid #d1d5db;
+}
+
+.billing-box label {
+    display: block;
+    margin: 8px 0;
+}
+
+.billing-box button {
+    width: 100%;
+    padding: 11px;
+    margin-top: 8px;
+    background: #2563eb;
+    color: #ffffff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* table */
+table {
+    width: 92%;
+    margin: 20px auto;
+    border-collapse: collapse;
+    background: #ffffff;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid #e5e7eb;
+}
+
+thead {
+    background: #2563eb;
+    color: #ffffff;
+}
+
+th, td {
+    padding: 10px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+tbody tr:nth-child(even) {
+    background: #f9fafb;
+}
+
+/* totals */
+h3, h2 {
+    margin: 6px 0;
+}
+
+#total { color: #2563eb; font-weight: bold; }
+#gst { color: #0f766e; font-weight: bold; }
+#billDiscountAmount { color: #b45309; font-weight: bold; }
+#grandTotal { color: #16a34a; font-weight: bold; font-size: 22px; }
+
+/* ========== BOTTOM SECTION ========== */
+.bottom-section {
+    background: #16a34a;
+    color: #ffffff;
+    text-align: center;
+    padding: 10px;
+    font-size: 13px;
+}
+
+/* ========== PRINT ========== */
+@media print {
+    .top-section,
+    .bottom-section {
+        background: #ffffff;
+        color: #000;
+    }
+
+    button, input {
+        display: none;
+    }
+}
+/* ===== TOP SECTION LAYOUT ===== */
+.top-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: #2563eb;
+    color: #ffffff;
+    padding: 15px 25px;
+}
+
+/* left side */
+.top-left {
+    text-align: left;
+}
+
+/* right side */
+.top-right {
+    display: flex;
+    align-items: center;
+    font-size: 14px;
+}
+
+.whatsapp-icon {
+    width: 20px;
+    height: 20px;
+    margin-right: 6px;
+}
+
+.contact-number {
+    font-weight: 500;
+}
+/* ===== INVOICE INFO INPUTS (MEDICAL BLUE) ===== */
+.invoice-info input {
+    border: 2px solid #2563eb;        /* medical blue border */
+    background: #eef4ff;              /* very light blue bg */
+    color: #1e3a8a;                   /* dark blue text */
+    font-weight: 500;
+}
+
+.invoice-info input::placeholder {
+    color: #3b82f6;                   /* blue placeholder */
+}
+
+/* focus effect (professional) */
+.invoice-info input:focus {
+    outline: none;
+    border-color: #1d4ed8;
+    background: #ffffff;
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+}
